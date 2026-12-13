@@ -1,0 +1,1553 @@
+{
+  "generatedAt": "2026-12-10T01:57:02.688Z",
+  "companies": [
+    {
+      "name": "Affirm",
+      "normalized": "affirm",
+      "ats": "greenhouse",
+      "slug": "affirm",
+      "domain": "affirm.com",
+      "source": "known",
+      "tier": 1
+    },
+    {
+      "name": "Airbnb",
+      "normalized": "airbnb",
+      "ats": "greenhouse",
+      "slug": "airbnb",
+      "domain": "airbnb.com",
+      "source": "known",
+      "tier": 1
+    },
+    {
+      "name": "Airtable",
+      "normalized": "airtable",
+      "ats": "greenhouse",
+      "slug": "airtable",
+      "domain": "airtable.com",
+      "source": "known",
+      "tier": 1
+    },
+    {
+      "name": "Anthropic",
+      "normalized": "anthropic",
+      "ats": "greenhouse",
+      "slug": "anthropic",
+      "domain": "anthropic.com",
+      "source": "known",
+      "tier": 1
+    },
+    {
+      "name": "Asana",
+      "normalized": "asana",
+      "ats": "greenhouse",
+      "slug": "asana",
+      "domain": "asana.com",
+      "source": "known",
+      "tier": 1
+    },
+    {
+      "name": "Block",
+      "normalized": "block",
+      "ats": "greenhouse",
+      "slug": "block",
+      "domain": "block.xyz",
+      "source": "known",
+      "tier": 1
+    },
+    {
+      "name": "Brex",
+      "normalized": "brex",
+      "ats": "greenhouse",
+      "slug": "brex",
+      "domain": "brex.com",
+      "source": "known",
+      "tier": 1
+    },
+    {
+      "name": "Checkr",
+      "normalized": "checkr",
+      "ats": "greenhouse",
+      "slug": "checkr",
+      "domain": "checkr.com",
+      "source": "known",
+      "tier": 1
+    },
+    {
+      "name": "Chime Financial, Inc",
+      "normalized": "chime financial",
+      "ats": "greenhouse",
+      "slug": "chime",
+      "domain": "chime.com",
+      "source": "known",
+      "tier": 1
+    },
+    {
+      "name": "Cloudflare",
+      "normalized": "cloudflare",
+      "ats": "greenhouse",
+      "slug": "cloudflare",
+      "domain": "cloudflare.com",
+      "source": "known",
+      "tier": 1
+    },
+    {
+      "name": "Cockroach Labs",
+      "normalized": "cockroach",
+      "ats": "greenhouse",
+      "slug": "cockroachlabs",
+      "domain": "cockroachlabs.com",
+      "source": "known",
+      "tier": 1
+    },
+    {
+      "name": "Cohere",
+      "normalized": "cohere",
+      "ats": "ashby",
+      "slug": "cohere",
+      "domain": "cohere.com",
+      "source": "known",
+      "tier": 1
+    },
+    {
+      "name": "Coinbase",
+      "normalized": "coinbase",
+      "ats": "greenhouse",
+      "slug": "coinbase",
+      "domain": "coinbase.com",
+      "source": "known",
+      "tier": 1
+    },
+    {
+      "name": "Databricks",
+      "normalized": "databricks",
+      "ats": "greenhouse",
+      "slug": "databricks",
+      "domain": "databricks.com",
+      "source": "known",
+      "tier": 1
+    },
+    {
+      "name": "Datadog",
+      "normalized": "datadog",
+      "ats": "greenhouse",
+      "slug": "datadog",
+      "domain": "datadoghq.com",
+      "source": "known",
+      "tier": 1
+    },
+    {
+      "name": "Discord",
+      "normalized": "discord",
+      "ats": "greenhouse",
+      "slug": "discord",
+      "domain": "discord.com",
+      "source": "known",
+      "tier": 1
+    },
+    {
+      "name": "Dropbox",
+      "normalized": "dropbox",
+      "ats": "greenhouse",
+      "slug": "dropbox",
+      "domain": "dropbox.com",
+      "source": "known",
+      "tier": 1
+    },
+    {
+      "name": "Duolingo",
+      "normalized": "duolingo",
+      "ats": "greenhouse",
+      "slug": "duolingo",
+      "domain": "duolingo.com",
+      "source": "known",
+      "tier": 1
+    },
+    {
+      "name": "Elastic",
+      "normalized": "elastic",
+      "ats": "greenhouse",
+      "slug": "elastic",
+      "domain": "elastic.co",
+      "source": "known",
+      "tier": 1
+    },
+    {
+      "name": "Fastly",
+      "normalized": "fastly",
+      "ats": "greenhouse",
+      "slug": "fastly",
+      "domain": "fastly.com",
+      "source": "known",
+      "tier": 1
+    },
+    {
+      "name": "Figma",
+      "normalized": "figma",
+      "ats": "greenhouse",
+      "slug": "figma",
+      "domain": "figma.com",
+      "source": "known",
+      "tier": 1
+    },
+    {
+      "name": "GitLab",
+      "normalized": "gitlab",
+      "ats": "greenhouse",
+      "slug": "gitlab",
+      "domain": "gitlab.com",
+      "source": "known",
+      "tier": 1
+    },
+    {
+      "name": "Grafana Labs",
+      "normalized": "grafana",
+      "ats": "greenhouse",
+      "slug": "grafanalabs",
+      "domain": "grafana.com",
+      "source": "known",
+      "tier": 1
+    },
+    {
+      "name": "Gusto, Inc.",
+      "normalized": "gusto",
+      "ats": "greenhouse",
+      "slug": "gusto",
+      "domain": "gusto.com",
+      "source": "known",
+      "tier": 1
+    },
+    {
+      "name": "Harvey",
+      "normalized": "harvey",
+      "ats": "ashby",
+      "slug": "harvey",
+      "domain": "harvey.ai",
+      "source": "known",
+      "tier": 1
+    },
+    {
+      "name": "Hugging Face",
+      "normalized": "hugging face",
+      "ats": "workable",
+      "slug": "huggingface",
+      "domain": "huggingface.co",
+      "source": "known",
+      "tier": 1
+    },
+    {
+      "name": "Instacart",
+      "normalized": "instacart",
+      "ats": "greenhouse",
+      "slug": "instacart",
+      "domain": "instacart.com",
+      "source": "known",
+      "tier": 1
+    },
+    {
+      "name": "Linear",
+      "normalized": "linear",
+      "ats": "ashby",
+      "slug": "linear",
+      "domain": "linear.app",
+      "source": "known",
+      "tier": 1
+    },
+    {
+      "name": "Lyft",
+      "normalized": "lyft",
+      "ats": "greenhouse",
+      "slug": "lyft",
+      "domain": "lyft.com",
+      "source": "known",
+      "tier": 1
+    },
+    {
+      "name": "MongoDB",
+      "normalized": "mongodb",
+      "ats": "greenhouse",
+      "slug": "mongodb",
+      "domain": "mongodb.com",
+      "source": "known",
+      "tier": 1
+    },
+    {
+      "name": "Notion",
+      "normalized": "notion",
+      "ats": "ashby",
+      "slug": "notion",
+      "domain": "notion.so",
+      "source": "known",
+      "tier": 1
+    },
+    {
+      "name": "Okta",
+      "normalized": "okta",
+      "ats": "greenhouse",
+      "slug": "okta",
+      "domain": "okta.com",
+      "source": "known",
+      "tier": 1
+    },
+    {
+      "name": "OpenAI",
+      "normalized": "openai",
+      "ats": "ashby",
+      "slug": "openai",
+      "domain": "openai.com",
+      "source": "known",
+      "tier": 1
+    },
+    {
+      "name": "Palantir Technologies",
+      "normalized": "palantir",
+      "ats": "lever",
+      "slug": "palantir",
+      "domain": "palantir.com",
+      "source": "known",
+      "tier": 1
+    },
+    {
+      "name": "Perplexity",
+      "normalized": "perplexity",
+      "ats": "ashby",
+      "slug": "perplexity",
+      "domain": "perplexity.ai",
+      "source": "known",
+      "tier": 1
+    },
+    {
+      "name": "Pinterest",
+      "normalized": "pinterest",
+      "ats": "greenhouse",
+      "slug": "pinterest",
+      "domain": "pinterest.com",
+      "source": "known",
+      "tier": 1
+    },
+    {
+      "name": "Plaid",
+      "normalized": "plaid",
+      "ats": "ashby",
+      "slug": "plaid",
+      "domain": "plaid.com",
+      "source": "known",
+      "tier": 1
+    },
+    {
+      "name": "Reddit",
+      "normalized": "reddit",
+      "ats": "greenhouse",
+      "slug": "reddit",
+      "domain": "reddit.com",
+      "source": "known",
+      "tier": 1
+    },
+    {
+      "name": "Robinhood",
+      "normalized": "robinhood",
+      "ats": "greenhouse",
+      "slug": "robinhood",
+      "domain": "robinhood.com",
+      "source": "known",
+      "tier": 1
+    },
+    {
+      "name": "Roblox",
+      "normalized": "roblox",
+      "ats": "greenhouse",
+      "slug": "roblox",
+      "domain": "roblox.com",
+      "source": "known",
+      "tier": 1
+    },
+    {
+      "name": "Samsara",
+      "normalized": "samsara",
+      "ats": "greenhouse",
+      "slug": "samsara",
+      "domain": "samsara.com",
+      "source": "known",
+      "tier": 1
+    },
+    {
+      "name": "Scale AI",
+      "normalized": "scale ai",
+      "ats": "greenhouse",
+      "slug": "scaleai",
+      "domain": "scale.com",
+      "source": "known",
+      "tier": 1
+    },
+    {
+      "name": "Snowflake",
+      "normalized": "snowflake",
+      "ats": "ashby",
+      "slug": "snowflake",
+      "domain": "snowflake.com",
+      "source": "known",
+      "tier": 1
+    },
+    {
+      "name": "Stripe",
+      "normalized": "stripe",
+      "ats": "greenhouse",
+      "slug": "stripe",
+      "domain": "stripe.com",
+      "source": "known",
+      "tier": 1
+    },
+    {
+      "name": "Supabase",
+      "normalized": "supabase",
+      "ats": "ashby",
+      "slug": "supabase",
+      "domain": "supabase.com",
+      "source": "known",
+      "tier": 1
+    },
+    {
+      "name": "Temporal Technologies",
+      "normalized": "temporal",
+      "ats": "ashby",
+      "slug": "temporal",
+      "domain": "temporal.io",
+      "source": "known",
+      "tier": 1
+    },
+    {
+      "name": "Toast",
+      "normalized": "toast",
+      "ats": "greenhouse",
+      "slug": "toast",
+      "domain": "pos.toasttab.com",
+      "source": "known",
+      "tier": 1
+    },
+    {
+      "name": "Twilio",
+      "normalized": "twilio",
+      "ats": "greenhouse",
+      "slug": "twilio",
+      "domain": "twilio.com",
+      "source": "known",
+      "tier": 1
+    },
+    {
+      "name": "Vercel",
+      "normalized": "vercel",
+      "ats": "greenhouse",
+      "slug": "vercel",
+      "domain": "vercel.com",
+      "source": "known",
+      "tier": 1
+    },
+    {
+      "name": "Webflow",
+      "normalized": "webflow",
+      "ats": "ashby",
+      "slug": "webflow",
+      "domain": "webflow.com",
+      "source": "known",
+      "tier": 1
+    },
+    {
+      "name": "Abacum",
+      "normalized": "abacum",
+      "ats": "ashby",
+      "slug": "abacum",
+      "domain": "abacum.ai",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "AIOS",
+      "normalized": "aios",
+      "ats": "ashby",
+      "slug": "aios",
+      "domain": "aiosmedical.notion.site",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "Algolia",
+      "normalized": "algolia",
+      "ats": "greenhouse",
+      "slug": "algolia",
+      "domain": "algolia.com",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "Alpaca ",
+      "normalized": "alpaca",
+      "ats": "greenhouse",
+      "slug": "alpaca",
+      "domain": "alpaca.markets",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "Amplitude",
+      "normalized": "amplitude",
+      "ats": "ashby",
+      "slug": "amplitude",
+      "domain": "amplitude.com",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "Apollo",
+      "normalized": "apollo",
+      "ats": "ashby",
+      "slug": "apollo",
+      "domain": "apollo.io",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "ARQ",
+      "normalized": "arq",
+      "ats": "ashby",
+      "slug": "arq",
+      "domain": "arqfinance.com",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "Ashby",
+      "normalized": "ashby",
+      "ats": "ashby",
+      "slug": "ashby",
+      "domain": "ashbyhq.com",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "Astranis",
+      "normalized": "astranis",
+      "ats": "greenhouse",
+      "slug": "astranis",
+      "domain": "astranis.com",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "AtoB",
+      "normalized": "atob",
+      "ats": "ashby",
+      "slug": "atob",
+      "domain": "atob.com",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "Avoca",
+      "normalized": "avoca",
+      "ats": "ashby",
+      "slug": "avoca",
+      "domain": "avoca.ai",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "Belvo",
+      "normalized": "belvo",
+      "ats": "ashby",
+      "slug": "belvo",
+      "domain": "belvo.com",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "Benepass",
+      "normalized": "benepass",
+      "ats": "ashby",
+      "slug": "benepass",
+      "domain": "benepass.com",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "BillionToOne",
+      "normalized": "billiontoone",
+      "ats": "greenhouse",
+      "slug": "billiontoone",
+      "domain": "billiontoone.com",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "Bitmovin",
+      "normalized": "bitmovin",
+      "ats": "greenhouse",
+      "slug": "bitmovin",
+      "domain": "bitmovin.com",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "Broccoli AI",
+      "normalized": "broccoli ai",
+      "ats": "ashby",
+      "slug": "broccoli",
+      "domain": "broccoli.com",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "Camber",
+      "normalized": "camber",
+      "ats": "ashby",
+      "slug": "camber",
+      "domain": "camber.health",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "Cambly",
+      "normalized": "cambly",
+      "ats": "ashby",
+      "slug": "cambly",
+      "domain": "cambly.com",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "Campfire",
+      "normalized": "campfire",
+      "ats": "ashby",
+      "slug": "campfire",
+      "domain": "campfire.ai",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "Canary Technologies Corp",
+      "normalized": "canary",
+      "ats": "lever",
+      "slug": "canarytechnologies",
+      "domain": "canarytechnologies.com",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "Candid Health",
+      "normalized": "candid health",
+      "ats": "ashby",
+      "slug": "candidhealth",
+      "domain": "joincandidhealth.com",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "ClassDojo",
+      "normalized": "classdojo",
+      "ats": "ashby",
+      "slug": "classdojo",
+      "domain": "classdojo.com",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "Clipboard",
+      "normalized": "clipboard",
+      "ats": "ashby",
+      "slug": "clipboard",
+      "domain": "clipboardworks.com",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "Complif",
+      "normalized": "complif",
+      "ats": "ashby",
+      "slug": "complif",
+      "domain": "complif.com",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "Conveo.ai",
+      "normalized": "conveo ai",
+      "ats": "ashby",
+      "slug": "conveo",
+      "domain": "conveo.ai",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "Curri",
+      "normalized": "curri",
+      "ats": "ashby",
+      "slug": "curri",
+      "domain": "curri.com",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "Deepgram",
+      "normalized": "deepgram",
+      "ats": "ashby",
+      "slug": "deepgram",
+      "domain": "deepgram.com",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "Double",
+      "normalized": "double",
+      "ats": "ashby",
+      "slug": "double",
+      "domain": "doublehq.com",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "Eight Sleep",
+      "normalized": "eight sleep",
+      "ats": "ashby",
+      "slug": "eightsleep",
+      "domain": "eightsleep.com",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "Encord",
+      "normalized": "encord",
+      "ats": "ashby",
+      "slug": "encord",
+      "domain": "encord.com",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "Faire",
+      "normalized": "faire",
+      "ats": "greenhouse",
+      "slug": "faire",
+      "domain": "faire.com",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "Fieldguide",
+      "normalized": "fieldguide",
+      "ats": "ashby",
+      "slug": "fieldguide",
+      "domain": "fieldguide.com",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "Finch",
+      "normalized": "finch",
+      "ats": "lever",
+      "slug": "finch",
+      "domain": "tryfinch.com",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "Fleek",
+      "normalized": "fleek",
+      "ats": "ashby",
+      "slug": "fleek",
+      "domain": "joinfleek.com",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "Flexport",
+      "normalized": "flexport",
+      "ats": "greenhouse",
+      "slug": "flexport",
+      "domain": "flexport.com",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "Fours",
+      "normalized": "fours",
+      "ats": "ashby",
+      "slug": "fours",
+      "domain": "fours.com",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "Freshpaint",
+      "normalized": "freshpaint",
+      "ats": "ashby",
+      "slug": "freshpaint",
+      "domain": "freshpaint.io",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "Gecko Robotics",
+      "normalized": "gecko robotics",
+      "ats": "ashby",
+      "slug": "gecko-robotics",
+      "domain": "geckorobotics.com",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "Gigs",
+      "normalized": "gigs",
+      "ats": "ashby",
+      "slug": "gigs",
+      "domain": "gigs.com",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "Ginkgo Bioworks Inc.",
+      "normalized": "ginkgo bioworks",
+      "ats": "greenhouse",
+      "slug": "ginkgobioworks",
+      "domain": "ginkgobioworks.com",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "GiveCampus",
+      "normalized": "givecampus",
+      "ats": "greenhouse",
+      "slug": "givecampus",
+      "domain": "go.givecampus.com",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "GOAT Group",
+      "normalized": "goat",
+      "ats": "greenhouse",
+      "slug": "goatgroup",
+      "domain": "goatgroup.com",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "Gridware",
+      "normalized": "gridware",
+      "ats": "lever",
+      "slug": "gridware",
+      "domain": "gridware.io",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "Groww",
+      "normalized": "groww",
+      "ats": "greenhouse",
+      "slug": "groww",
+      "domain": "groww.in",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "Human Archive",
+      "normalized": "human archive",
+      "ats": "ashby",
+      "slug": "humanarchive",
+      "domain": "humanarchive.ai",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "Human Interest",
+      "normalized": "human interest",
+      "ats": "greenhouse",
+      "slug": "humaninterest",
+      "domain": "humaninterest.com",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "InfluxData",
+      "normalized": "influxdata",
+      "ats": "ashby",
+      "slug": "influxdata",
+      "domain": "influxdata.com",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "Instawork",
+      "normalized": "instawork",
+      "ats": "greenhouse",
+      "slug": "instawork",
+      "domain": "instawork.com",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "Juicebox",
+      "normalized": "juicebox",
+      "ats": "ashby",
+      "slug": "juicebox",
+      "domain": "juicebox.ai",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "Kalshi",
+      "normalized": "kalshi",
+      "ats": "greenhouse",
+      "slug": "kalshi",
+      "domain": "kalshi.com",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "Kombo",
+      "normalized": "kombo",
+      "ats": "ashby",
+      "slug": "kombo",
+      "domain": "kombo.dev",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "Latent",
+      "normalized": "latent",
+      "ats": "ashby",
+      "slug": "latent",
+      "domain": "latenthealth.com",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "Lattice",
+      "normalized": "lattice",
+      "ats": "greenhouse",
+      "slug": "lattice",
+      "domain": "lattice.com",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "Legora",
+      "normalized": "legora",
+      "ats": "ashby",
+      "slug": "legora",
+      "domain": "legora.com",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "Lob",
+      "normalized": "lob",
+      "ats": "greenhouse",
+      "slug": "lob",
+      "domain": "lob.com",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "Magic",
+      "normalized": "magic",
+      "ats": "ashby",
+      "slug": "magic",
+      "domain": "getmagic.com",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "Mashgin",
+      "normalized": "mashgin",
+      "ats": "lever",
+      "slug": "mashgin",
+      "domain": "mashgin.com",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "May Mobility",
+      "normalized": "may mobility",
+      "ats": "greenhouse",
+      "slug": "maymobility",
+      "domain": "maymobility.com",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "Meesho",
+      "normalized": "meesho",
+      "ats": "lever",
+      "slug": "meesho",
+      "domain": "meesho.com",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "Middesk",
+      "normalized": "middesk",
+      "ats": "ashby",
+      "slug": "middesk",
+      "domain": "middesk.com",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "Mintlify",
+      "normalized": "mintlify",
+      "ats": "ashby",
+      "slug": "mintlify",
+      "domain": "mintlify.com",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "Modern Health",
+      "normalized": "modern health",
+      "ats": "greenhouse",
+      "slug": "modernhealth",
+      "domain": "modernhealth.com",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "Modern Treasury",
+      "normalized": "modern treasury",
+      "ats": "ashby",
+      "slug": "moderntreasury",
+      "domain": "moderntreasury.com",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "NABIS",
+      "normalized": "nabis",
+      "ats": "greenhouse",
+      "slug": "nabis",
+      "domain": "nabis.com",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "Nova Credit",
+      "normalized": "nova credit",
+      "ats": "greenhouse",
+      "slug": "novacredit",
+      "domain": "novacredit.com",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "NOX METALS",
+      "normalized": "nox metals",
+      "ats": "ashby",
+      "slug": "nox-metals",
+      "domain": "noxmetals.com",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "Numeral",
+      "normalized": "numeral",
+      "ats": "ashby",
+      "slug": "numeral",
+      "domain": "numeral.com",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "Odeko",
+      "normalized": "odeko",
+      "ats": "greenhouse",
+      "slug": "odeko",
+      "domain": "odeko.com",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "OneChronos",
+      "normalized": "onechronos",
+      "ats": "ashby",
+      "slug": "onechronos",
+      "domain": "onechronos.com",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "Oneleet",
+      "normalized": "oneleet",
+      "ats": "ashby",
+      "slug": "oneleet",
+      "domain": "oneleet.com",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "Ophelia",
+      "normalized": "ophelia",
+      "ats": "greenhouse",
+      "slug": "ophelia",
+      "domain": "ophelia.com",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "Outset",
+      "normalized": "outset",
+      "ats": "ashby",
+      "slug": "outset",
+      "domain": "outset.ai",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "Pair Team",
+      "normalized": "pair team",
+      "ats": "greenhouse",
+      "slug": "pairteam",
+      "domain": "pairteam.com",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "Pelago",
+      "normalized": "pelago",
+      "ats": "greenhouse",
+      "slug": "pelago",
+      "domain": "pelagohealth.com",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "PermitFlow",
+      "normalized": "permitflow",
+      "ats": "ashby",
+      "slug": "permitflow",
+      "domain": "permitflow.com",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "PicnicAI",
+      "normalized": "picnicai",
+      "ats": "greenhouse",
+      "slug": "picnicai",
+      "domain": "picnic.ai",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "Postscript",
+      "normalized": "postscript",
+      "ats": "greenhouse",
+      "slug": "postscript",
+      "domain": "postscript.io",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "Prodigal",
+      "normalized": "prodigal",
+      "ats": "greenhouse",
+      "slug": "prodigal",
+      "domain": "prodigaltech.com",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "Prolific ",
+      "normalized": "prolific",
+      "ats": "greenhouse",
+      "slug": "prolific",
+      "domain": "prolific.com",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "Promise",
+      "normalized": "promise",
+      "ats": "ashby",
+      "slug": "promise",
+      "domain": "promise-pay.com",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "Pylon",
+      "normalized": "pylon",
+      "ats": "ashby",
+      "slug": "pylon",
+      "domain": "usepylon.com",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "Quartzy",
+      "normalized": "quartzy",
+      "ats": "lever",
+      "slug": "quartzy",
+      "domain": "quartzy.com",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "Quicknode",
+      "normalized": "quicknode",
+      "ats": "ashby",
+      "slug": "quicknode",
+      "domain": "quicknode.com",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "Quindar",
+      "normalized": "quindar",
+      "ats": "ashby",
+      "slug": "quindar",
+      "domain": "quindar.space",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "Qventus",
+      "normalized": "qventus",
+      "ats": "greenhouse",
+      "slug": "qventus",
+      "domain": "qventus.com",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "RADAR",
+      "normalized": "radar",
+      "ats": "greenhouse",
+      "slug": "radar",
+      "domain": "goradar.com",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "Recidiviz",
+      "normalized": "recidiviz",
+      "ats": "greenhouse",
+      "slug": "recidiviz",
+      "domain": "recidiviz.org",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "Rescale",
+      "normalized": "rescale",
+      "ats": "ashby",
+      "slug": "rescale",
+      "domain": "rescale.com",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "RevenueCat",
+      "normalized": "revenuecat",
+      "ats": "ashby",
+      "slug": "revenuecat",
+      "domain": "revenuecat.com",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "Roboflow",
+      "normalized": "roboflow",
+      "ats": "ashby",
+      "slug": "roboflow",
+      "domain": "roboflow.com",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "Sendbird",
+      "normalized": "sendbird",
+      "ats": "greenhouse",
+      "slug": "sendbird",
+      "domain": "sendbird.com",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "Short Story",
+      "normalized": "short story",
+      "ats": "ashby",
+      "slug": "shortstory",
+      "domain": "shortstorybox.com",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "Snappr",
+      "normalized": "snappr",
+      "ats": "lever",
+      "slug": "snappr",
+      "domain": "snappr.com",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "Stepful",
+      "normalized": "stepful",
+      "ats": "ashby",
+      "slug": "stepful",
+      "domain": "stepful.com",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "Taktile",
+      "normalized": "taktile",
+      "ats": "ashby",
+      "slug": "taktile",
+      "domain": "taktile.com",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "Tavus",
+      "normalized": "tavus",
+      "ats": "ashby",
+      "slug": "tavus",
+      "domain": "tavus.io",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "Tempo",
+      "normalized": "tempo",
+      "ats": "greenhouse",
+      "slug": "tempo",
+      "domain": "tempo.fit",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "Tennr",
+      "normalized": "tennr",
+      "ats": "ashby",
+      "slug": "tennr",
+      "domain": "tennr.com",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "Tovala",
+      "normalized": "tovala",
+      "ats": "lever",
+      "slug": "tovala",
+      "domain": "tovala.com",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "Treasury Prime",
+      "normalized": "treasury prime",
+      "ats": "greenhouse",
+      "slug": "treasuryprime",
+      "domain": "treasuryprime.com",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "TRM Labs",
+      "normalized": "trm",
+      "ats": "ashby",
+      "slug": "trm-labs",
+      "domain": "trmlabs.com",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "Vanta",
+      "normalized": "vanta",
+      "ats": "ashby",
+      "slug": "vanta",
+      "domain": "vanta.com",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "Verse Medical",
+      "normalized": "verse medical",
+      "ats": "ashby",
+      "slug": "versemedical",
+      "domain": "versemedical.com",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "Vetcove",
+      "normalized": "vetcove",
+      "ats": "ashby",
+      "slug": "vetcove",
+      "domain": "vetcove.com",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "voize",
+      "normalized": "voize",
+      "ats": "ashby",
+      "slug": "voize",
+      "domain": "voize.de",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "Wonderly",
+      "normalized": "wonderly",
+      "ats": "ashby",
+      "slug": "wonderly",
+      "domain": "wonderly.com",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "Xendit",
+      "normalized": "xendit",
+      "ats": "greenhouse",
+      "slug": "xendit",
+      "domain": "xendit.co",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "Y Combinator",
+      "normalized": "y combinator",
+      "ats": "ashby",
+      "slug": "ycombinator",
+      "domain": "ycombinator.com",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "Zapier",
+      "normalized": "zapier",
+      "ats": "ashby",
+      "slug": "zapier",
+      "domain": "zapier.com",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "Zip",
+      "normalized": "zip",
+      "ats": "ashby",
+      "slug": "zip",
+      "domain": "ziphq.com",
+      "source": "yc-oss",
+      "tier": 2
+    },
+    {
+      "name": "General Dynamics Mission Systems",
+      "normalized": "general dynamics mission systems",
+      "ats": "icims",
+      "slug": "careers-gdms",
+      "domain": "gdmissionsystems.com",
+      "source": "known",
+      "tier": 2
+    },
+    {
+      "name": "Peraton",
+      "normalized": "peraton",
+      "ats": "icims",
+      "slug": "careers-peraton",
+      "domain": "peraton.com",
+      "source": "known",
+      "tier": 2
+    },
+    {
+      "name": "Susquehanna International Group",
+      "normalized": "susquehanna international group",
+      "ats": "icims",
+      "slug": "careers-sig",
+      "domain": "sig.com",
+      "source": "known",
+      "tier": 1
+    },
+    {
+      "name": "Sysmex",
+      "normalized": "sysmex",
+      "ats": "icims",
+      "slug": "careers-sysmex",
+      "domain": "sysmex.com",
+      "source": "known",
+      "tier": 2
+    },
+    {
+      "name": "Nutanix",
+      "normalized": "nutanix",
+      "ats": "jobvite",
+      "slug": "nutanix",
+      "domain": "nutanix.com",
+      "source": "known",
+      "tier": 2
+    },
+    {
+      "name": "Internet Brands",
+      "normalized": "internet brands",
+      "ats": "jobvite",
+      "slug": "internetbrands",
+      "domain": "internetbrands.com",
+      "source": "known",
+      "tier": 2
+    },
+    {
+      "name": "Pinnacle Live",
+      "normalized": "pinnacle live",
+      "ats": "jobvite",
+      "slug": "pinnaclelive",
+      "domain": "pinnaclelive.com",
+      "source": "known",
+      "tier": 2
+    },
+    {
+      "name": "Altamira",
+      "normalized": "altamira",
+      "ats": "jobvite",
+      "slug": "altamiracorps",
+      "domain": "altamiracorp.com",
+      "source": "known",
+      "tier": 2
+    },
+    {
+      "name": "bunq",
+      "normalized": "bunq",
+      "ats": "recruitee",
+      "slug": "bunq",
+      "domain": "bunq.com",
+      "source": "known",
+      "tier": 2
+    },
+    {
+      "name": "Hard Rock Digital",
+      "normalized": "hard rock digital",
+      "ats": "recruitee",
+      "slug": "hardrockdigital",
+      "domain": "hardrockdigital.com",
+      "source": "known",
+      "tier": 2
+    },
+    {
+      "name": "Natuvion",
+      "normalized": "natuvion",
+      "ats": "recruitee",
+      "slug": "natuvion",
+      "domain": "natuvion.com",
+      "source": "known",
+      "tier": 2
+    },
+    {
+      "name": "Pugpig",
+      "normalized": "pugpig",
+      "ats": "recruitee",
+      "slug": "pugpig",
+      "domain": "pugpig.com",
+      "source": "known",
+      "tier": 2
+    }
+  ]
+}

@@ -1,0 +1,343 @@
+{
+  "offers": [
+    {
+      "updated_at": "2026-12-10 12:13:56 UTC",
+      "city": "Hollywood",
+      "category_code": "customer_service",
+      "position": 1841,
+      "postal_code": null,
+      "department": "Customer Operations",
+      "dynamic_fields": [],
+      "salary": {
+        "max": null,
+        "min": null,
+        "period": null,
+        "currency": null
+      },
+      "slug": "analyst-fraud-4",
+      "country_code": "US",
+      "cover_image": null,
+      "options_cover_letter": "optional",
+      "options_phone": "required",
+      "location": "Hollywood, Florida, United States",
+      "max_hours": null,
+      "options_title": "off",
+      "state_code": "FL",
+      "min_hours_per_week": null,
+      "requirements": "<p class=\"MsoNormal\" style=\"text-align:start;\"><strong>What are we looking for?</strong></p><p class=\"MsoNormal\" style=\"text-align:start;\">Successful candidates will be self-driven and a self-motivated team player capable of working efficiently in a high-volume real-time environment. The role is best suited for a candidate who thrives in a fast-paced, ever-changing environment with a passion for sports and gaming.</p><p style=\"min-height: 1.7em;\"></p><ul><li><p>Previous work experience in Banking, payments, fraud, disputes, or iGaming industries (preferred).</p></li><li><p>Knowledge of Location Compliance, Multi-Accounting and Financial Crime is preferred.</p></li><li><p>Good investigation skills, sound judgement and the ability to review and interpret data and activity to make sound decisions</p></li><li><p>Knowledge of gambling and sports betting, and how customers engage with those products, is an advantage.</p></li><li><p>Analytical skill set, with the ability to communicate</p></li><li><p>Strong interpersonal skills</p></li><li><p>Knowledge and understanding of the rules and regulations of the gaming industry</p></li><li><p>The ability to adapt to changing priorities and to thrive in a face-paced work environment</p></li><li><p>Experience in troubleshooting and triaging complicated matters related to customer inquiries.</p></li><li><p>Candidates must be computer literate with experience in MS Office applications.</p></li><li><p>As we strive to give our customers the best possible experience, we operate at the speed of sports, so candidates must be prepared to work flexible hours to mirror the sporting schedule.</p></li></ul><p class=\"MsoNormal\" style=\"text-align:start;\"><strong><br>What\u2019s in it for you?</strong></p><p class=\"MsoNormal\" style=\"text-align:start;\">We offer our employees more than just competitive compensation. Our team benefits include:</p><ul><li><p>Competitive pay and benefits</p></li><li><p>Start-up culture backed by a secure, global brand</p></li><li><p>Potential Hybrid Scheduling</p></li></ul><p class=\"MsoNormal\" style=\"text-align:start;\"><strong><br>Roster of Uniques</strong></p><p class=\"MsoNormal\" style=\"text-align:start;\">We care deeply about every interaction our customers have with us, and trust and empower our staff to own and drive their experience. Our vision for our business and customers is built on fostering a diverse and inclusive work environment where regardless of background or beliefs you feel able to be authentic and bring all your talent into play. We want to celebrate you being you (we are an equal opportunity employer).</p>",
+      "on_site": false,
+      "locations_question_type": "multiple_choice",
+      "options_cv": "required",
+      "company_name": "Hard Rock Digital",
+      "careers_url": "https://hardrockdigital.recruitee.com/o/analyst-fraud-4",
+      "open_questions": [
+        {
+          "id": 3326955,
+          "position": 1,
+          "options": {},
+          "required": true,
+          "body": "Do you/have you worked for Hard Rock?",
+          "kind": "boolean",
+          "translations": {
+            "en": {
+              "body": "Do you/have you worked for Hard Rock?"
+            }
+          },
+          "open_question_options": []
+        }
+      ],
+      "country": "United States",
+      "title": "Analyst - Fraud",
+      "location_question_visible": false,
+      "options_photo": "off",
+      "hybrid": true,
+      "careers_apply_url": "https://hardrockdigital.recruitee.com/o/analyst-fraud-4/c/new",
+      "sharing_description": "What are we building? Hard Rock Digital is a fiercely focused team working to become the best online sportsbook, casino, and social gaming company in the world. We're building a deeply curious team wi",
+      "description": "<p class=\"MsoNormal\" style=\"text-align:start;\"><strong>What are we building?</strong></p><p>Hard Rock Digital is a <strong>fiercely focused</strong> team working to become the best online sportsbook, casino, and social gaming company in the world. We're building a <strong>deeply curious</strong> team with a passion for learning, operating, and building new products and technologies for millions of consumers. We're <strong>customer-obsessed</strong> \u2014 we care about each customer interaction, experience, behavior, and insight, and strive to ensure we're always acting authentically.</p><p style=\"min-height: 1.7em;\"></p><p>Rooted in the kindred spirits of Hard Rock and the Seminole Tribe of Florida, Hard Rock Digital taps a brand known the world over as the leader in gaming, entertainment, and hospitality. We're taking that foundation of success and bringing it to the digital space - ready to join us?</p><p class=\"MsoNormal\" style=\"text-align:start;min-height: 1.7em;\"></p><p class=\"MsoNormal\" style=\"text-align:start;\"><strong>What\u2019s the position?</strong></p><p class=\"MsoNormal\" style=\"text-align:start;\">We are looking for a well-rounded individual with experience in ecommerce payments to roll up their sleeves and join us as one of our Analysts. This role will report into the Payments &amp; Fraud team and be responsible for protecting both the customer as well as the business by providing professional, accurate, and realistic expectations for all matters related to the potential fraud side of the i-gaming space.</p><p style=\"min-height: 1.7em;\"></p><ul><li><p>Analyst will be responsible for validating and verifying customer documentation when further verification is necessary. As well as verification of account ownership.</p></li><li><p>Reviewing customers\u2019 financial transaction history. Including but not limited to, financial records, bank statements, and credit card statements.</p></li><li><p>Validating fraud alerts that are generated by our fraud prevention tools and systems.</p></li><li><p>Perform in-depth analysis and prepare comprehensive investigative summaries to support and prove scenarios of fraud.</p></li><li><p>Create and manage internal controls and generate incident reports.</p></li></ul>",
+      "translations": {
+        "en": {
+          "description": "<p class=\"MsoNormal\" style=\"text-align:start;\"><strong>What are we building?</strong></p><p>Hard Rock Digital is a <strong>fiercely focused</strong> team working to become the best online sportsbook, casino, and social gaming company in the world. We're building a <strong>deeply curious</strong> team with a passion for learning, operating, and building new products and technologies for millions of consumers. We're <strong>customer-obsessed</strong> \u2014 we care about each customer interaction, experience, behavior, and insight, and strive to ensure we're always acting authentically.</p><p style=\"min-height: 1.7em;\"></p><p>Rooted in the kindred spirits of Hard Rock and the Seminole Tribe of Florida, Hard Rock Digital taps a brand known the world over as the leader in gaming, entertainment, and hospitality. We're taking that foundation of success and bringing it to the digital space - ready to join us?</p><p class=\"MsoNormal\" style=\"text-align:start;min-height: 1.7em;\"></p><p class=\"MsoNormal\" style=\"text-align:start;\"><strong>What\u2019s the position?</strong></p><p class=\"MsoNormal\" style=\"text-align:start;\">We are looking for a well-rounded individual with experience in ecommerce payments to roll up their sleeves and join us as one of our Analysts. This role will report into the Payments &amp; Fraud team and be responsible for protecting both the customer as well as the business by providing professional, accurate, and realistic expectations for all matters related to the potential fraud side of the i-gaming space.</p><p style=\"min-height: 1.7em;\"></p><ul><li><p>Analyst will be responsible for validating and verifying customer documentation when further verification is necessary. As well as verification of account ownership.</p></li><li><p>Reviewing customers\u2019 financial transaction history. Including but not limited to, financial records, bank statements, and credit card statements.</p></li><li><p>Validating fraud alerts that are generated by our fraud prevention tools and systems.</p></li><li><p>Perform in-depth analysis and prepare comprehensive investigative summaries to support and prove scenarios of fraud.</p></li><li><p>Create and manage internal controls and generate incident reports.</p></li></ul>",
+          "title": "Analyst - Fraud",
+          "highlight": null,
+          "requirements": "<p class=\"MsoNormal\" style=\"text-align:start;\"><strong>What are we looking for?</strong></p><p class=\"MsoNormal\" style=\"text-align:start;\">Successful candidates will be self-driven and a self-motivated team player capable of working efficiently in a high-volume real-time environment. The role is best suited for a candidate who thrives in a fast-paced, ever-changing environment with a passion for sports and gaming.</p><p style=\"min-height: 1.7em;\"></p><ul><li><p>Previous work experience in Banking, payments, fraud, disputes, or iGaming industries (preferred).</p></li><li><p>Knowledge of Location Compliance, Multi-Accounting and Financial Crime is preferred.</p></li><li><p>Good investigation skills, sound judgement and the ability to review and interpret data and activity to make sound decisions</p></li><li><p>Knowledge of gambling and sports betting, and how customers engage with those products, is an advantage.</p></li><li><p>Analytical skill set, with the ability to communicate</p></li><li><p>Strong interpersonal skills</p></li><li><p>Knowledge and understanding of the rules and regulations of the gaming industry</p></li><li><p>The ability to adapt to changing priorities and to thrive in a face-paced work environment</p></li><li><p>Experience in troubleshooting and triaging complicated matters related to customer inquiries.</p></li><li><p>Candidates must be computer literate with experience in MS Office applications.</p></li><li><p>As we strive to give our customers the best possible experience, we operate at the speed of sports, so candidates must be prepared to work flexible hours to mirror the sporting schedule.</p></li></ul><p class=\"MsoNormal\" style=\"text-align:start;\"><strong><br>What\u2019s in it for you?</strong></p><p class=\"MsoNormal\" style=\"text-align:start;\">We offer our employees more than just competitive compensation. Our team benefits include:</p><ul><li><p>Competitive pay and benefits</p></li><li><p>Start-up culture backed by a secure, global brand</p></li><li><p>Potential Hybrid Scheduling</p></li></ul><p class=\"MsoNormal\" style=\"text-align:start;\"><strong><br>Roster of Uniques</strong></p><p class=\"MsoNormal\" style=\"text-align:start;\">We care deeply about every interaction our customers have with us, and trust and empower our staff to own and drive their experience. Our vision for our business and customers is built on fostering a diverse and inclusive work environment where regardless of background or beliefs you feel able to be authentic and bring all your talent into play. We want to celebrate you being you (we are an equal opportunity employer).</p>",
+          "sharing_image": "https://recruitee-main.s3.eu-central-1.amazonaws.com/offers/2866619/normal_sharing_16hdh4hyvbef.jpg",
+          "locations_question": "What is your preferred work location?",
+          "sharing_description": "What are we building? Hard Rock Digital is a fiercely focused team working to become the best online sportsbook, casino, and social gaming company in the world. We're building a deeply curious team wi",
+          "sharing_title": "Analyst - Fraud"
+        }
+      },
+      "employment_type_code": "fulltime_permanent",
+      "remote": false,
+      "tags": [
+        "P1051"
+      ],
+      "locations_question_required": true,
+      "experience_code": "experienced",
+      "sharing_image": "https://recruitee-main.s3.eu-central-1.amazonaws.com/offers/2866619/normal_sharing_16hdh4hyvbef.jpg",
+      "locations": [
+        {
+          "id": 48011,
+          "name": "Hollywood, FL",
+          "state": "Florida",
+          "country": "United States",
+          "city": "Hollywood",
+          "translations": {
+            "en": {
+              "name": "Hollywood, FL",
+              "city": "Hollywood",
+              "postal_code": null,
+              "street": null,
+              "note": null
+            }
+          },
+          "country_code": "US",
+          "state_code": "FL",
+          "postal_code": null,
+          "street": null,
+          "note": null
+        }
+      ],
+      "education_code": "certification",
+      "id": 2866619,
+      "highlight": null,
+      "max_hours_per_week": null,
+      "sharing_title": "Analyst - Fraud",
+      "close_at": null,
+      "min_hours": null,
+      "guid": "shv2n",
+      "mailbox_email": "job.shv2n@hardrockdigital.recruitee.com",
+      "state_name": "Florida",
+      "created_at": "2026-12-10 10:01:57 UTC",
+      "status": "published",
+      "options_salutation": "off",
+      "published_at": "2026-12-10 10:03:55 UTC",
+      "locations_question": "What is your preferred work location?"
+    },
+    {
+      "updated_at": "2026-12-08 17:02:09 UTC",
+      "city": "United States",
+      "category_code": "administrative",
+      "position": 1840,
+      "postal_code": null,
+      "department": "Sportsbook",
+      "dynamic_fields": [],
+      "salary": {
+        "max": null,
+        "min": null,
+        "period": null,
+        "currency": null
+      },
+      "slug": "qa-analyst-sportsbook-2",
+      "country_code": "US",
+      "cover_image": null,
+      "options_cover_letter": "optional",
+      "options_phone": "required",
+      "location": "Remote job",
+      "max_hours": null,
+      "options_title": "off",
+      "state_code": "FL",
+      "min_hours_per_week": null,
+      "requirements": "<p><strong><span style=\"color:#000000\">What are we looking for?</span></strong></p><p><span style=\"color:#000000\">A meticulous, customer-obsessed QA professional who takes pride in catching what others miss. You bring:</span></p><ul><li><p><span style=\"color:#000000\">1+ year of experience in QA, content operations, trading, or a related sportsbook/online gaming function</span></p></li><li><p><span style=\"color:#000000\">Strong, demonstrable sports betting knowledge. You understand the sporting calendar, can easily identify leagues across the globe, and grasp how markets, prices, and bet types work.&nbsp;</span></p></li><li><p><span style=\"color:#000000\">Exceptional attention to detail and QA rigor. Use a systematic approach to checklists paired with the instinct to spot anomalies and connect unrelated issues into systemic problems</span></p></li><li><p><span style=\"color:#000000\">The ability to multi-task and work on multiple issues simultaneously, with strong organization skills</span></p></li><li><p><span style=\"color:#000000\">Clear written and verbal communication, with the confidence to escalate and to challenge plans constructively</span></p></li></ul><p style=\"min-height: 1.7em;\"></p><p><strong><span style=\"color:#000000\">What\u2019s in it for you?</span></strong></p><p><span style=\"color:#000000\">We offer our employees more than just competitive compensation. Our team benefits include:</span></p><ul><li><p><span style=\"color:#000000\">Competitive pay and benefits</span></p></li><li><p><span style=\"color:#000000\">Flexible vacation allowance</span></p></li><li><p><span style=\"color:#000000\">Remote-first, flexible work hours</span></p></li><li><p><span style=\"color:#000000\">Startup culture backed by a secure, global brand</span></p></li><li><p><span style=\"color:#000000\">The opportunity to safeguard a product experience enjoyed by millions as part of a passionate team</span></p></li></ul><p style=\"min-height: 1.7em;\"></p><p><strong><span style=\"color:#000000\">Roster of Uniques</span></strong></p><p><span style=\"color:#000000\">We care deeply about every interaction our customers have with us, and trust and empower our staff to own and drive their experience. Our vision for our business and customers is built on fostering a diverse and inclusive work environment where regardless of background or beliefs you feel able to be authentic and bring all your talent into play. We want to celebrate you being you (we are an equal opportunity employer).</span></p>",
+      "on_site": false,
+      "locations_question_type": "multiple_choice",
+      "options_cv": "required",
+      "company_name": "Hard Rock Digital",
+      "careers_url": "https://hardrockdigital.recruitee.com/o/qa-analyst-sportsbook-2",
+      "open_questions": [
+        {
+          "id": 3326955,
+          "position": 1,
+          "options": {},
+          "required": true,
+          "body": "Do you/have you worked for Hard Rock?",
+          "kind": "boolean",
+          "translations": {
+            "en": {
+              "body": "Do you/have you worked for Hard Rock?"
+            }
+          },
+          "open_question_options": []
+        }
+      ],
+      "country": "United States",
+      "title": "QA Analyst - Sportsbook",
+      "location_question_visible": false,
+      "options_photo": "off",
+      "hybrid": false,
+      "careers_apply_url": "https://hardrockdigital.recruitee.com/o/qa-analyst-sportsbook-2/c/new",
+      "sharing_description": "What are we building? Hard Rock Digital is a fiercely focused team working to become the best online sportsbook, casino, and social gaming company in the world. We're building a deeply curious team wi",
+      "description": "<p><strong><span style=\"color:#000000\">What are we building?</span></strong></p><p><span style=\"color:#000000\">Hard Rock Digital is a </span><strong><span style=\"color:#000000\">fiercely focused</span></strong><span style=\"color:#000000\"> team working to become the best online sportsbook, casino, and social gaming company in the world. We're building a </span><strong><span style=\"color:#000000\">deeply curious</span></strong><span style=\"color:#000000\"> team with a passion for learning, operating, and building new products and technologies for millions of consumers. We're </span><strong><span style=\"color:#000000\">customer-obsessed</span></strong><span style=\"color:#000000\"> \u2014 we care about each customer interaction, experience, behavior, and insight, and strive to ensure we're always acting authentically.</span><br></p><p><span style=\"color:#000000\">Rooted in the kindred spirits of Hard Rock and the Seminole Tribe of Florida, Hard Rock Digital taps a brand known the world over as the leader in gaming, entertainment, and hospitality. We're taking that foundation of success and bringing it to the digital space - ready to join us?&nbsp;</span></p><p style=\"min-height: 1.7em;\"></p><p><strong><span style=\"color:#000000\">What\u2019s the position?</span></strong></p><p><span style=\"color:#000000\">We are seeking a detail-obsessed and highly motivated QA Analyst to join our Sportsbook team.</span></p><p style=\"min-height: 1.7em;\"></p><p><span style=\"color:#000000\">As a Sportsbook QA Analyst, you will be the customer\u2019s advocate. The eyes and ears ensuring every market, price, and offer that reaches our app is accurate, relevant, and compliant. Through continuous real-time monitoring, systematic checklist execution, and sharp pattern recognition, you will identify issues before they impact customers, escalate them quickly, and partner across the business to drive them to resolution.</span></p><p style=\"min-height: 1.7em;\"></p><p><span style=\"color:#000000\">The role requires close collaboration with teams across the business, including Trading, Content Operations, Event Control, Planning, and Product. You\u2019ll work in a fast-moving environment, so strong organization and the ability to prioritize under pressure are essential.</span></p><p style=\"min-height: 1.7em;\"></p><p><span style=\"color:#000000\">Key Responsibilities</span></p><p><span style=\"color:#000000\">Daily Monitoring &amp; Assessment</span></p><ul><li><p><span style=\"color:#000000\">Perform real-time surveillance of sportsbook application functionality and content accuracy across all betting markets</span></p></li><li><p><span style=\"color:#000000\">Execute comprehensive daily QA checklists, systematically reviewing app features, content, and offerings</span></p></li><li><p><span style=\"color:#000000\">Test user experience flows like bet placement, promo activation and app navigation.</span></p></li><li><p><span style=\"color:#000000\">Proactively identify potential issues beyond standard procedures, recognizing patterns in recurring problems</span></p></li><li><p><span style=\"color:#000000\">Increase surveillance during major sporting events and tentpole windows, and provide post-release monitoring for new features and updates</span></p></li></ul><p style=\"min-height: 1.7em;\"></p><p><span style=\"color:#000000\">Strategic Quality Assessment</span></p><ul><li><p><span style=\"color:#000000\">Verify implementation of the Planning team\u2019s content strategies and offerings</span></p></li><li><p><span style=\"color:#000000\">Challenge content plans when a customer-experience or strategy conflict arises, backed by real-time data</span></p></li><li><p><span style=\"color:#000000\">Recommend content prioritization adjustments based on live performance and customer behavior</span></p></li><li><p><span style=\"color:#000000\">Confirm all offered betting products are compliant and within regulatory requirements</span></p></li><li><p><span style=\"color:#000000\">Map the customer journey, identify pain points, and recommend user-flow optimizations</span><br></p></li></ul><p><span style=\"color:#000000\">Documentation &amp; Communication</span></p><ul><li><p><span style=\"color:#000000\">Produce detailed daily QA reports with clear issue prioritization and customer-impact assessment</span></p></li><li><p><span style=\"color:#000000\">Escalate critical, customer-impacting issues to the appropriate teams immediately</span></p></li><li><p><span style=\"color:#000000\">Provide clear, actionable feedback to Trading, Content Operations, Product, and Tech teams</span></p></li><li><p><span style=\"color:#000000\">Maintain accurate records of all identified issues, resolutions, and resolution times</span></p></li><li><p><span style=\"color:#000000\">Support incident channel verification and sign-off processes</span></p></li></ul>",
+      "translations": {
+        "en": {
+          "description": "<p><strong><span style=\"color:#000000\">What are we building?</span></strong></p><p><span style=\"color:#000000\">Hard Rock Digital is a </span><strong><span style=\"color:#000000\">fiercely focused</span></strong><span style=\"color:#000000\"> team working to become the best online sportsbook, casino, and social gaming company in the world. We're building a </span><strong><span style=\"color:#000000\">deeply curious</span></strong><span style=\"color:#000000\"> team with a passion for learning, operating, and building new products and technologies for millions of consumers. We're </span><strong><span style=\"color:#000000\">customer-obsessed</span></strong><span style=\"color:#000000\"> \u2014 we care about each customer interaction, experience, behavior, and insight, and strive to ensure we're always acting authentically.</span><br></p><p><span style=\"color:#000000\">Rooted in the kindred spirits of Hard Rock and the Seminole Tribe of Florida, Hard Rock Digital taps a brand known the world over as the leader in gaming, entertainment, and hospitality. We're taking that foundation of success and bringing it to the digital space - ready to join us?&nbsp;</span></p><p style=\"min-height: 1.7em;\"></p><p><strong><span style=\"color:#000000\">What\u2019s the position?</span></strong></p><p><span style=\"color:#000000\">We are seeking a detail-obsessed and highly motivated QA Analyst to join our Sportsbook team.</span></p><p style=\"min-height: 1.7em;\"></p><p><span style=\"color:#000000\">As a Sportsbook QA Analyst, you will be the customer\u2019s advocate. The eyes and ears ensuring every market, price, and offer that reaches our app is accurate, relevant, and compliant. Through continuous real-time monitoring, systematic checklist execution, and sharp pattern recognition, you will identify issues before they impact customers, escalate them quickly, and partner across the business to drive them to resolution.</span></p><p style=\"min-height: 1.7em;\"></p><p><span style=\"color:#000000\">The role requires close collaboration with teams across the business, including Trading, Content Operations, Event Control, Planning, and Product. You\u2019ll work in a fast-moving environment, so strong organization and the ability to prioritize under pressure are essential.</span></p><p style=\"min-height: 1.7em;\"></p><p><span style=\"color:#000000\">Key Responsibilities</span></p><p><span style=\"color:#000000\">Daily Monitoring &amp; Assessment</span></p><ul><li><p><span style=\"color:#000000\">Perform real-time surveillance of sportsbook application functionality and content accuracy across all betting markets</span></p></li><li><p><span style=\"color:#000000\">Execute comprehensive daily QA checklists, systematically reviewing app features, content, and offerings</span></p></li><li><p><span style=\"color:#000000\">Test user experience flows like bet placement, promo activation and app navigation.</span></p></li><li><p><span style=\"color:#000000\">Proactively identify potential issues beyond standard procedures, recognizing patterns in recurring problems</span></p></li><li><p><span style=\"color:#000000\">Increase surveillance during major sporting events and tentpole windows, and provide post-release monitoring for new features and updates</span></p></li></ul><p style=\"min-height: 1.7em;\"></p><p><span style=\"color:#000000\">Strategic Quality Assessment</span></p><ul><li><p><span style=\"color:#000000\">Verify implementation of the Planning team\u2019s content strategies and offerings</span></p></li><li><p><span style=\"color:#000000\">Challenge content plans when a customer-experience or strategy conflict arises, backed by real-time data</span></p></li><li><p><span style=\"color:#000000\">Recommend content prioritization adjustments based on live performance and customer behavior</span></p></li><li><p><span style=\"color:#000000\">Confirm all offered betting products are compliant and within regulatory requirements</span></p></li><li><p><span style=\"color:#000000\">Map the customer journey, identify pain points, and recommend user-flow optimizations</span><br></p></li></ul><p><span style=\"color:#000000\">Documentation &amp; Communication</span></p><ul><li><p><span style=\"color:#000000\">Produce detailed daily QA reports with clear issue prioritization and customer-impact assessment</span></p></li><li><p><span style=\"color:#000000\">Escalate critical, customer-impacting issues to the appropriate teams immediately</span></p></li><li><p><span style=\"color:#000000\">Provide clear, actionable feedback to Trading, Content Operations, Product, and Tech teams</span></p></li><li><p><span style=\"color:#000000\">Maintain accurate records of all identified issues, resolutions, and resolution times</span></p></li><li><p><span style=\"color:#000000\">Support incident channel verification and sign-off processes</span></p></li></ul>",
+          "title": "QA Analyst - Sportsbook",
+          "highlight": null,
+          "requirements": "<p><strong><span style=\"color:#000000\">What are we looking for?</span></strong></p><p><span style=\"color:#000000\">A meticulous, customer-obsessed QA professional who takes pride in catching what others miss. You bring:</span></p><ul><li><p><span style=\"color:#000000\">1+ year of experience in QA, content operations, trading, or a related sportsbook/online gaming function</span></p></li><li><p><span style=\"color:#000000\">Strong, demonstrable sports betting knowledge. You understand the sporting calendar, can easily identify leagues across the globe, and grasp how markets, prices, and bet types work.&nbsp;</span></p></li><li><p><span style=\"color:#000000\">Exceptional attention to detail and QA rigor. Use a systematic approach to checklists paired with the instinct to spot anomalies and connect unrelated issues into systemic problems</span></p></li><li><p><span style=\"color:#000000\">The ability to multi-task and work on multiple issues simultaneously, with strong organization skills</span></p></li><li><p><span style=\"color:#000000\">Clear written and verbal communication, with the confidence to escalate and to challenge plans constructively</span></p></li></ul><p style=\"min-height: 1.7em;\"></p><p><strong><span style=\"color:#000000\">What\u2019s in it for you?</span></strong></p><p><span style=\"color:#000000\">We offer our employees more than just competitive compensation. Our team benefits include:</span></p><ul><li><p><span style=\"color:#000000\">Competitive pay and benefits</span></p></li><li><p><span style=\"color:#000000\">Flexible vacation allowance</span></p></li><li><p><span style=\"color:#000000\">Remote-first, flexible work hours</span></p></li><li><p><span style=\"color:#000000\">Startup culture backed by a secure, global brand</span></p></li><li><p><span style=\"color:#000000\">The opportunity to safeguard a product experience enjoyed by millions as part of a passionate team</span></p></li></ul><p style=\"min-height: 1.7em;\"></p><p><strong><span style=\"color:#000000\">Roster of Uniques</span></strong></p><p><span style=\"color:#000000\">We care deeply about every interaction our customers have with us, and trust and empower our staff to own and drive their experience. Our vision for our business and customers is built on fostering a diverse and inclusive work environment where regardless of background or beliefs you feel able to be authentic and bring all your talent into play. We want to celebrate you being you (we are an equal opportunity employer).</span></p>",
+          "sharing_image": "https://recruitee-main.s3.eu-central-1.amazonaws.com/offers/2861174/normal_sharing_ntvl23db6d8c.jpg",
+          "locations_question": "What is your preferred work location?",
+          "sharing_description": "What are we building? Hard Rock Digital is a fiercely focused team working to become the best online sportsbook, casino, and social gaming company in the world. We're building a deeply curious team wi",
+          "sharing_title": "QA Analyst - Sportsbook"
+        }
+      },
+      "employment_type_code": "fulltime_permanent",
+      "remote": true,
+      "tags": [
+        "P1134"
+      ],
+      "locations_question_required": true,
+      "experience_code": "experienced",
+      "sharing_image": "https://recruitee-main.s3.eu-central-1.amazonaws.com/offers/2861174/normal_sharing_ntvl23db6d8c.jpg",
+      "locations": [
+        {
+          "id": 270241,
+          "name": "United States",
+          "state": "Florida",
+          "country": "United States",
+          "city": "United States",
+          "translations": {
+            "en": {
+              "name": "United States",
+              "city": "United States",
+              "postal_code": null,
+              "street": null,
+              "note": null
+            }
+          },
+          "country_code": "US",
+          "state_code": "FL",
+          "postal_code": null,
+          "street": null,
+          "note": null
+        }
+      ],
+      "education_code": "certification",
+      "id": 2861174,
+      "highlight": null,
+      "max_hours_per_week": null,
+      "sharing_title": "QA Analyst - Sportsbook",
+      "close_at": null,
+      "min_hours": null,
+      "guid": "fpoh6",
+      "mailbox_email": "job.fpoh6@hardrockdigital.recruitee.com",
+      "state_name": "Florida",
+      "created_at": "2026-12-08 16:59:29 UTC",
+      "status": "published",
+      "options_salutation": "off",
+      "published_at": "2026-12-08 17:02:09 UTC",
+      "locations_question": "What is your preferred work location?"
+    },
+    {
+      "updated_at": "2026-12-04 13:57:59 UTC",
+      "city": "United States",
+      "category_code": "marketing_pr",
+      "position": 1839,
+      "postal_code": null,
+      "department": "Marketing",
+      "dynamic_fields": [],
+      "salary": {
+        "max": null,
+        "min": null,
+        "period": null,
+        "currency": null
+      },
+      "slug": "senior-coordinator-partnership-evaluation-measurement",
+      "country_code": "US",
+      "cover_image": null,
+      "options_cover_letter": "optional",
+      "options_phone": "required",
+      "location": "Remote job",
+      "max_hours": null,
+      "options_title": "off",
+      "state_code": "FL",
+      "min_hours_per_week": null,
+      "requirements": "<p><strong><span style=\"color:#000000\">What are we looking for?</span></strong></p><p><span style=\"color:#000000\">You love diving into the numbers, and you are just as comfortable making them make sense for people who are not numbers people. You are organized, detail-oriented, adaptable, and quick to learn new tools. You want to understand why a partnership works, not just whether it did or didn\u2019t; you want to contribute to making it better, ensuring it fulfills our marketing and business objectives.</span></p><p style=\"min-height: 1.7em;\"></p><p><span style=\"color:#000000\">We're looking for:</span></p><ul><li><p><span style=\"color:#000000\">2 to 4 years of experience in sports or entertainment partnerships, partnership insights, marketing analytics, business intelligence, consumer research, or a related field</span></p></li><li><p><span style=\"color:#000000\">Bachelor's degree in Marketing, Sports Management, Business, Analytics, or a related field</span></p></li><li><p><span style=\"color:#000000\">Working knowledge of BI and analytics tools (Tableau/Power BI, Amplitude, Snowflake, or similar) and comfortable using AI tools to speed up analysis. You don't need experience with every tool listed.</span></p></li><li><p><span style=\"color:#000000\">Ability to build clean, easy-to-interpret slides that highlight data findings yet still tell a clear story&nbsp;</span></p></li><li><p><span style=\"color:#000000\">Familiarity with traditional partnership assets (i.e. signage, digital, hospitality, IP, content, social, experiential) and how they're valued as well as experience with evaluating non-traditional partnerships (i.e. media, lifestyle, and entertainment)</span></p></li><li><p><span style=\"color:#000000\">High attention to detail and a habit of QC-ing your own work</span></p></li><li><p><span style=\"color:#000000\">Strong written and verbal communicator who works well both independently and across teams</span></p></li><li><p><span style=\"color:#000000\">Can explain data to audiences with different levels of data savviness</span></p></li><li><p><span style=\"color:#000000\">Organized self-starter who juggles competing priorities, meets deadlines, and keeps work quality high in a fast-paced, fully remote environment,</span></p></li><li><p><span style=\"color:#000000\">Ability to work with ambiguity, adapt to changing needs, and create structure and frameworks for an evolving team</span></p></li><li><p><span style=\"color:#000000\">Passion for sports, sports betting, entertainment, and/or gaming</span></p></li></ul><p style=\"min-height: 1.7em;\"></p><p><span style=\"color:#000000\">Bonus points</span></p><ul><li><p><span style=\"color:#000000\">Experience on the agency, brand, team, or league side of a sponsorship</span></p></li><li><p><span style=\"color:#000000\">Intermediate or advanced Excel or Google Sheets skills (i.e. pivot tables, VLOOKUPs, basic modeling)</span></p></li><li><p><span style=\"color:#000000\">Exposure to brand lift studies, fan research, survey data, consumer insights and market research</span></p></li><li><p><span style=\"color:#000000\">Experience in regulated industries or online gaming, casino and/or sportsbook&nbsp;</span></p></li></ul><p style=\"min-height: 1.7em;\"></p><p><strong><span style=\"color:#000000\">What's in it for you?</span></strong></p><p><span style=\"color:#000000\">We offer our employees more than just competitive compensation and benefits. Our team benefits include, but are not limited to:</span></p><ul><li><p><span style=\"color:#000000\">Remote: Enjoy the flexibility of remote work, with opportunities for in-person collaboration at our Davie, FL headquarters at least twice a year, or a hybrid arrangement</span></p></li><li><p><span style=\"color:#000000\">Innovative Environment: Join a team that thrives on pushing boundaries</span></p></li><li><p><span style=\"color:#000000\">Growth Opportunities: As we scale, your role will evolve, providing you with unlimited opportunities for personal and professional growth</span></p></li><li><p><span style=\"color:#000000\">Diverse and Inclusive: Join a team that values diversity, inclusivity, and embraces varied perspectives</span></p></li><li><p><span style=\"color:#000000\">Backing of a globally recognized brand and enterprise-level resources</span></p></li></ul><p style=\"min-height: 1.7em;\"></p><p><strong><span style=\"color:#000000\">Roster of uniques</span></strong></p><p><span style=\"color:#000000\">We care deeply about every interaction our customers have with us, and trust and empower our staff to own and drive their experience. Our vision for our business and customers is built on fostering a diverse and inclusive work environment where, regardless of background or beliefs, you feel able to be authentic and bring all your talent into play. We want to celebrate you being you (we are an equal opportunity employer).</span></p>",
+      "on_site": false,
+      "locations_question_type": "multiple_choice",
+      "options_cv": "required",
+      "company_name": "Hard Rock Digital",
+      "careers_url": "https://hardrockdigital.recruitee.com/o/senior-coordinator-partnership-evaluation-measurement",
+      "open_questions": [
+        {
+          "id": 3326955,
+          "position": 1,
+          "options": {},
+          "required": true,
+          "body": "Do you/have you worked for Hard Rock?",
+          "kind": "boolean",
+          "translations": {
+            "en": {
+              "body": "Do you/have you worked for Hard Rock?"
+            }
+          },
+          "open_question_options": []
+        }
+      ],
+      "country": "United States",
+      "title": "Senior Coordinator - Partnership Evaluation & Measurement",
+      "location_question_visible": false,
+      "options_photo": "off",
+      "hybrid": false,
+      "careers_apply_url": "https://hardrockdigital.recruitee.com/o/senior-coordinator-partnership-evaluation-measurement/c/new",
+      "sharing_description": "What are we building? Hard Rock Digital is a fiercely focused team working to become the best online sportsbook, casino, and social gaming company in the world. We're building a deeply curious team wi",
+      "description": "<p><strong><span style=\"color:#000000\">What are we building?</span></strong></p><p><span style=\"color:#000000\">Hard Rock Digital is a </span><strong><span style=\"color:#000000\">fiercely focused</span></strong><span style=\"color:#000000\"> team working to become the best online sportsbook, casino, and social gaming company in the world. We're building a </span><strong><span style=\"color:#000000\">deeply curious</span></strong><span style=\"color:#000000\"> team with a passion for learning, operating, and building new products and technologies for millions of consumers. We're </span><strong><span style=\"color:#000000\">customer-obsessed</span></strong><span style=\"color:#000000\"> \u2014 we care about each customer interaction, experience, behavior, and insight, and strive to ensure we're always acting authentically.</span></p><p style=\"min-height: 1.7em;\"></p><p><span style=\"color:#000000\">Rooted in the kindred spirits of Hard Rock and the Seminole Tribe of Florida, Hard Rock Digital taps into a brand known worldwide as a leader in gaming, entertainment, and hospitality. We're bringing that legacy into the digital space. Ready to join us?</span></p><p style=\"min-height: 1.7em;\"></p><p><strong><span style=\"color:#000000\">What's the position?</span></strong></p><p><span style=\"color:#000000\">The Senior Coordinator, Partnership Evaluation &amp; Measurement is the engine behind how Hard Rock Bet values partnership opportunities and measures its existing sports and entertainment partnerships. Reporting to the Senior Manager, Strategic Partnership Evaluation &amp; Measurement, you will own the data pulls, recaps, trackers and first-pass evaluations that feed renewal, investment, and activation decisions across our portfolio of teams, leagues, talent and major events.</span></p><p style=\"min-height: 1.7em;\"></p><p><span style=\"color:#000000\">This role is built for someone who is equal parts analyst, organizer, and problem-solver. You will keep our measurement engine running week to week, turn numbers into clear visuals, and take on first-pass valuations of inbound opportunities, so the team can move faster on the deals that matter most. You will work closely with Partnership Marketing, Analytics, Media Strategy, VIP, Insights, Brand &amp; Integrated Marketing, and agency stakeholders.</span></p><p style=\"min-height: 1.7em;\"></p><p><strong><span style=\"color:#000000\">What you'll do</span></strong></p><p><strong><span style=\"color:#000000\">Measurement and reporting</span></strong></p><ul><li><p><span style=\"color:#000000\">Own the monthly partnership recap cadence across the portfolio, pulling, QC-ing, and visualizing data (i.e. acquisition, engagement, reactivations, actives, LTV, Sportsbook vs. PMR, venue traffic, app opens, etc.)</span></p></li><li><p><span style=\"color:#000000\">Synthesize and evaluate partnership data to demonstrate ROI/ROO, identifying trends and turning them into actionable insights and strategic recommendations</span></p></li><li><p><span style=\"color:#000000\">Maintain partnership performance dashboards and request enhancements from the Analytics team</span></p></li><li><p><span style=\"color:#000000\">Support setup and QC of venue geofence (POI) data and route fixes to the promotions/analytics teams</span></p></li><li><p><span style=\"color:#000000\">Analyze performance of activation/promotional mechanics against defined KPIs and communicate data trends &amp; learnings (i.e. Bet and Get cohorts, QR codes, digital links, on-site promo programs, etc.)&nbsp;</span></p></li></ul><p style=\"min-height: 1.7em;\"></p><p><strong><span style=\"color:#000000\">Evaluation and valuation support</span></strong></p><ul><li><p><span style=\"color:#000000\">Run first-pass evaluations of inbound sponsorship opportunities using the team's valuation model and evaluation tools, escalating larger or complex deals to the Senior Manager</span></p></li><li><p><span style=\"color:#000000\">Gather asset, audience, and market sizing inputs (including fan demographics for new markets, teams, and talent) to build asset request lists and recommend pricing assumptions for new and renewing deals</span></p></li><li><p><span style=\"color:#000000\">Maintain a benchmark library of rate cards, CPMs, hospitality/VIP experience comps, sourced from Media Strategy, VIP, partner materials and independent research</span></p></li></ul><p style=\"min-height: 1.7em;\"></p><p><strong><span style=\"color:#000000\">Trackers and portfolio operations</span></strong></p><ul><li><p><span style=\"color:#000000\">Own the recap, option and renewal calendar for the partnerships portfolio, flagging pinch points well ahead of deadlines</span></p></li><li><p><span style=\"color:#000000\">Maintain the VIP hospitality cost allocation tracker, comparing estimated asset value to actual budget</span></p></li><li><p><span style=\"color:#000000\">Track measurement spend (brand impact studies and other measurement tools) and coordinate with research and measurement vendors on timelines, deliverables, and data handoffs</span></p></li><li><p><span style=\"color:#000000\">Keep a log of declined opportunities with rationale</span></p></li></ul><p style=\"min-height: 1.7em;\"></p><p><strong><span style=\"color:#000000\">Storytelling and enablement</span></strong></p><ul><li><p><span style=\"color:#000000\">Draft end-of-season internal recaps, renewal recommendation decks, QBR materials, and one-pagers for the Senior Manager to refine</span></p></li><li><p><span style=\"color:#000000\">Keep team informed on partnership trends within sports, casino, gaming, entertainment, and mobile app industries</span></p></li><li><p><span style=\"color:#000000\">Help Partnership Marketing coordinators and managers use and understand data in renewal, option, and activation planning and optimization&nbsp;</span></p></li><li><p><span style=\"color:#000000\">Document measurement methodology and definitions so reporting stays consistent across partners</span></p></li></ul>",
+      "translations": {
+        "en": {
+          "description": "<p><strong><span style=\"color:#000000\">What are we building?</span></strong></p><p><span style=\"color:#000000\">Hard Rock Digital is a </span><strong><span style=\"color:#000000\">fiercely focused</span></strong><span style=\"color:#000000\"> team working to become the best online sportsbook, casino, and social gaming company in the world. We're building a </span><strong><span style=\"color:#000000\">deeply curious</span></strong><span style=\"color:#000000\"> team with a passion for learning, operating, and building new products and technologies for millions of consumers. We're </span><strong><span style=\"color:#000000\">customer-obsessed</span></strong><span style=\"color:#000000\"> \u2014 we care about each customer interaction, experience, behavior, and insight, and strive to ensure we're always acting authentically.</span></p><p style=\"min-height: 1.7em;\"></p><p><span style=\"color:#000000\">Rooted in the kindred spirits of Hard Rock and the Seminole Tribe of Florida, Hard Rock Digital taps into a brand known worldwide as a leader in gaming, entertainment, and hospitality. We're bringing that legacy into the digital space. Ready to join us?</span></p><p style=\"min-height: 1.7em;\"></p><p><strong><span style=\"color:#000000\">What's the position?</span></strong></p><p><span style=\"color:#000000\">The Senior Coordinator, Partnership Evaluation &amp; Measurement is the engine behind how Hard Rock Bet values partnership opportunities and measures its existing sports and entertainment partnerships. Reporting to the Senior Manager, Strategic Partnership Evaluation &amp; Measurement, you will own the data pulls, recaps, trackers and first-pass evaluations that feed renewal, investment, and activation decisions across our portfolio of teams, leagues, talent and major events.</span></p><p style=\"min-height: 1.7em;\"></p><p><span style=\"color:#000000\">This role is built for someone who is equal parts analyst, organizer, and problem-solver. You will keep our measurement engine running week to week, turn numbers into clear visuals, and take on first-pass valuations of inbound opportunities, so the team can move faster on the deals that matter most. You will work closely with Partnership Marketing, Analytics, Media Strategy, VIP, Insights, Brand &amp; Integrated Marketing, and agency stakeholders.</span></p><p style=\"min-height: 1.7em;\"></p><p><strong><span style=\"color:#000000\">What you'll do</span></strong></p><p><strong><span style=\"color:#000000\">Measurement and reporting</span></strong></p><ul><li><p><span style=\"color:#000000\">Own the monthly partnership recap cadence across the portfolio, pulling, QC-ing, and visualizing data (i.e. acquisition, engagement, reactivations, actives, LTV, Sportsbook vs. PMR, venue traffic, app opens, etc.)</span></p></li><li><p><span style=\"color:#000000\">Synthesize and evaluate partnership data to demonstrate ROI/ROO, identifying trends and turning them into actionable insights and strategic recommendations</span></p></li><li><p><span style=\"color:#000000\">Maintain partnership performance dashboards and request enhancements from the Analytics team</span></p></li><li><p><span style=\"color:#000000\">Support setup and QC of venue geofence (POI) data and route fixes to the promotions/analytics teams</span></p></li><li><p><span style=\"color:#000000\">Analyze performance of activation/promotional mechanics against defined KPIs and communicate data trends &amp; learnings (i.e. Bet and Get cohorts, QR codes, digital links, on-site promo programs, etc.)&nbsp;</span></p></li></ul><p style=\"min-height: 1.7em;\"></p><p><strong><span style=\"color:#000000\">Evaluation and valuation support</span></strong></p><ul><li><p><span style=\"color:#000000\">Run first-pass evaluations of inbound sponsorship opportunities using the team's valuation model and evaluation tools, escalating larger or complex deals to the Senior Manager</span></p></li><li><p><span style=\"color:#000000\">Gather asset, audience, and market sizing inputs (including fan demographics for new markets, teams, and talent) to build asset request lists and recommend pricing assumptions for new and renewing deals</span></p></li><li><p><span style=\"color:#000000\">Maintain a benchmark library of rate cards, CPMs, hospitality/VIP experience comps, sourced from Media Strategy, VIP, partner materials and independent research</span></p></li></ul><p style=\"min-height: 1.7em;\"></p><p><strong><span style=\"color:#000000\">Trackers and portfolio operations</span></strong></p><ul><li><p><span style=\"color:#000000\">Own the recap, option and renewal calendar for the partnerships portfolio, flagging pinch points well ahead of deadlines</span></p></li><li><p><span style=\"color:#000000\">Maintain the VIP hospitality cost allocation tracker, comparing estimated asset value to actual budget</span></p></li><li><p><span style=\"color:#000000\">Track measurement spend (brand impact studies and other measurement tools) and coordinate with research and measurement vendors on timelines, deliverables, and data handoffs</span></p></li><li><p><span style=\"color:#000000\">Keep a log of declined opportunities with rationale</span></p></li></ul><p style=\"min-height: 1.7em;\"></p><p><strong><span style=\"color:#000000\">Storytelling and enablement</span></strong></p><ul><li><p><span style=\"color:#000000\">Draft end-of-season internal recaps, renewal recommendation decks, QBR materials, and one-pagers for the Senior Manager to refine</span></p></li><li><p><span style=\"color:#000000\">Keep team informed on partnership trends within sports, casino, gaming, entertainment, and mobile app industries</span></p></li><li><p><span style=\"color:#000000\">Help Partnership Marketing coordinators and managers use and understand data in renewal, option, and activation planning and optimization&nbsp;</span></p></li><li><p><span style=\"color:#000000\">Document measurement methodology and definitions so reporting stays consistent across partners</span></p></li></ul>",
+          "title": "Senior Coordinator - Partnership Evaluation & Measurement",
+          "highlight": null,
+          "requirements": "<p><strong><span style=\"color:#000000\">What are we looking for?</span></strong></p><p><span style=\"color:#000000\">You love diving into the numbers, and you are just as comfortable making them make sense for people who are not numbers people. You are organized, detail-oriented, adaptable, and quick to learn new tools. You want to understand why a partnership works, not just whether it did or didn\u2019t; you want to contribute to making it better, ensuring it fulfills our marketing and business objectives.</span></p><p style=\"min-height: 1.7em;\"></p><p><span style=\"color:#000000\">We're looking for:</span></p><ul><li><p><span style=\"color:#000000\">2 to 4 years of experience in sports or entertainment partnerships, partnership insights, marketing analytics, business intelligence, consumer research, or a related field</span></p></li><li><p><span style=\"color:#000000\">Bachelor's degree in Marketing, Sports Management, Business, Analytics, or a related field</span></p></li><li><p><span style=\"color:#000000\">Working knowledge of BI and analytics tools (Tableau/Power BI, Amplitude, Snowflake, or similar) and comfortable using AI tools to speed up analysis. You don't need experience with every tool listed.</span></p></li><li><p><span style=\"color:#000000\">Ability to build clean, easy-to-interpret slides that highlight data findings yet still tell a clear story&nbsp;</span></p></li><li><p><span style=\"color:#000000\">Familiarity with traditional partnership assets (i.e. signage, digital, hospitality, IP, content, social, experiential) and how they're valued as well as experience with evaluating non-traditional partnerships (i.e. media, lifestyle, and entertainment)</span></p></li><li><p><span style=\"color:#000000\">High attention to detail and a habit of QC-ing your own work</span></p></li><li><p><span style=\"color:#000000\">Strong written and verbal communicator who works well both independently and across teams</span></p></li><li><p><span style=\"color:#000000\">Can explain data to audiences with different levels of data savviness</span></p></li><li><p><span style=\"color:#000000\">Organized self-starter who juggles competing priorities, meets deadlines, and keeps work quality high in a fast-paced, fully remote environment,</span></p></li><li><p><span style=\"color:#000000\">Ability to work with ambiguity, adapt to changing needs, and create structure and frameworks for an evolving team</span></p></li><li><p><span style=\"color:#000000\">Passion for sports, sports betting, entertainment, and/or gaming</span></p></li></ul><p style=\"min-height: 1.7em;\"></p><p><span style=\"color:#000000\">Bonus points</span></p><ul><li><p><span style=\"color:#000000\">Experience on the agency, brand, team, or league side of a sponsorship</span></p></li><li><p><span style=\"color:#000000\">Intermediate or advanced Excel or Google Sheets skills (i.e. pivot tables, VLOOKUPs, basic modeling)</span></p></li><li><p><span style=\"color:#000000\">Exposure to brand lift studies, fan research, survey data, consumer insights and market research</span></p></li><li><p><span style=\"color:#000000\">Experience in regulated industries or online gaming, casino and/or sportsbook&nbsp;</span></p></li></ul><p style=\"min-height: 1.7em;\"></p><p><strong><span style=\"color:#000000\">What's in it for you?</span></strong></p><p><span style=\"color:#000000\">We offer our employees more than just competitive compensation and benefits. Our team benefits include, but are not limited to:</span></p><ul><li><p><span style=\"color:#000000\">Remote: Enjoy the flexibility of remote work, with opportunities for in-person collaboration at our Davie, FL headquarters at least twice a year, or a hybrid arrangement</span></p></li><li><p><span style=\"color:#000000\">Innovative Environment: Join a team that thrives on pushing boundaries</span></p></li><li><p><span style=\"color:#000000\">Growth Opportunities: As we scale, your role will evolve, providing you with unlimited opportunities for personal and professional growth</span></p></li><li><p><span style=\"color:#000000\">Diverse and Inclusive: Join a team that values diversity, inclusivity, and embraces varied perspectives</span></p></li><li><p><span style=\"color:#000000\">Backing of a globally recognized brand and enterprise-level resources</span></p></li></ul><p style=\"min-height: 1.7em;\"></p><p><strong><span style=\"color:#000000\">Roster of uniques</span></strong></p><p><span style=\"color:#000000\">We care deeply about every interaction our customers have with us, and trust and empower our staff to own and drive their experience. Our vision for our business and customers is built on fostering a diverse and inclusive work environment where, regardless of background or beliefs, you feel able to be authentic and bring all your talent into play. We want to celebrate you being you (we are an equal opportunity employer).</span></p>",
+          "sharing_image": "https://recruitee-main.s3.eu-central-1.amazonaws.com/offers/2857436/normal_sharing_fnl187dc2a65.jpg",
+          "locations_question": "What is your preferred work location?",
+          "sharing_description": "What are we building? Hard Rock Digital is a fiercely focused team working to become the best online sportsbook, casino, and social gaming company in the world. We're building a deeply curious team wi",
+          "sharing_title": "Senior Coordinator - Partnership Evaluation & Measurement"
+        }
+      },
+      "employment_type_code": "fulltime_permanent",
+      "remote": true,
+      "tags": [
+        "P2019"
+      ],
+      "locations_question_required": true,
+      "experience_code": "experienced",
+      "sharing_image": "https://recruitee-main.s3.eu-central-1.amazonaws.com/offers/2857436/normal_sharing_fnl187dc2a65.jpg",
+      "locations": [
+        {
+          "id": 270241,
+          "name": "United States",
+          "state": "Florida",
+          "country": "United States",
+          "city": "United States",
+          "translations": {
+            "en": {
+              "name": "United States",
+              "city": "United States",
+              "postal_code": null,
+              "street": null,
+              "note": null
+            }
+          },
+          "country_code": "US",
+          "state_code": "FL",
+          "postal_code": null,
+          "street": null,
+          "note": null
+        }
+      ],
+      "education_code": "bachelor_degree",
+      "id": 2857436,
+      "highlight": null,
+      "max_hours_per_week": null,
+      "sharing_title": "Senior Coordinator - Partnership Evaluation & Measurement",
+      "close_at": null,
+      "min_hours": null,
+      "guid": "1howf",
+      "mailbox_email": "job.1howf@hardrockdigital.recruitee.com",
+      "state_name": "Florida",
+      "created_at": "2026-12-04 13:55:01 UTC",
+      "status": "published",
+      "options_salutation": "off",
+      "published_at": "2026-12-04 13:57:59 UTC",
+      "locations_question": "What is your preferred work location?"
+    }
+  ]
+}

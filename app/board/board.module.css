@@ -1,0 +1,687 @@
+/* Kanban, drawer, funnel and velocity chart. Tokens come from ui.css. */
+
+.page {
+  min-height: 100dvh;
+}
+
+/* ---------- Kanban ---------- */
+
+.embeddedBoard {
+  display: grid;
+  gap: 10px;
+  min-width: 0;
+}
+
+.kanbanBar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--muted);
+}
+
+.stat strong {
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+}
+
+.toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 26px;
+  padding: 0 9px;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-m);
+  background: var(--raised);
+  color: var(--ink);
+  font: inherit;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.toggle:hover {
+  background: var(--hover);
+}
+
+.pill {
+  min-width: 18px;
+  padding: 0 5px;
+  border-radius: 999px;
+  background: var(--sunken);
+  color: var(--muted);
+  font-size: 11px;
+  text-align: center;
+}
+
+.toast {
+  margin: 0;
+  min-height: 0;
+  color: var(--low);
+}
+
+.toast:empty {
+  display: none;
+}
+
+.board {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(250px, 1fr);
+  gap: 10px;
+  overflow-x: auto;
+  padding-bottom: 8px;
+  scroll-snap-type: x proximity;
+  -webkit-overflow-scrolling: touch;
+}
+
+.column {
+  display: flex;
+  flex-direction: column;
+  min-height: 160px;
+  max-height: calc(100dvh - 260px);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-l);
+  background: var(--sunken);
+  scroll-snap-align: start;
+}
+
+.closedColumn {
+  opacity: 0.75;
+}
+
+.dropTarget {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.columnHeader {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  padding: 10px 12px;
+  font-size: 12.5px;
+  font-weight: 600;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--faint);
+}
+
+.dot_saved {
+  background: var(--faint);
+}
+.dot_applied {
+  background: var(--accent);
+}
+.dot_screening {
+  background: var(--bot-grok);
+}
+.dot_assessment {
+  background: var(--mid);
+}
+.dot_interviewing {
+  background: var(--bot-muse);
+}
+.dot_offer,
+.dot_accepted {
+  background: var(--good);
+}
+.dot_rejected {
+  background: var(--low);
+}
+.dot_withdrawn {
+  background: var(--bot-none);
+}
+
+.count {
+  margin-left: auto;
+  color: var(--faint);
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+}
+
+.cards {
+  display: grid;
+  align-content: start;
+  gap: 6px;
+  padding: 0 8px 8px;
+  overflow-y: auto;
+}
+
+.empty {
+  margin: 0;
+  padding: 16px 8px;
+  color: var(--faint);
+  text-align: center;
+  font-size: 12px;
+}
+
+.card {
+  display: grid;
+  gap: 4px;
+  padding: 10px 11px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-m);
+  background: var(--raised);
+  cursor: grab;
+}
+
+.card:hover {
+  border-color: var(--line-strong);
+}
+
+.dragging {
+  opacity: 0.4;
+}
+
+.pending {
+  opacity: 0.6;
+}
+
+.cardTop {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.company {
+  font-weight: 600;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.dream {
+  margin-left: auto;
+  padding: 0 6px;
+  border-radius: 999px;
+  color: var(--bot-claude);
+  border: 1px solid color-mix(in srgb, var(--bot-claude) 45%, transparent);
+  font-size: 11px;
+  font-weight: 500;
+}
+
+.role {
+  margin: 0;
+  color: var(--muted);
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 10px;
+  margin: 2px 0 0;
+  color: var(--faint);
+  font-size: 12px;
+}
+
+.stale {
+  color: var(--mid);
+}
+
+.link {
+  color: var(--accent);
+  text-decoration: none;
+  font-size: 12px;
+}
+
+.link:hover {
+  text-decoration: underline;
+}
+
+.due {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  margin: 2px 0 0;
+  padding: 4px 7px;
+  border-radius: var(--radius-s);
+  background: var(--sunken);
+  font-size: 12px;
+}
+
+.overdue {
+  color: var(--low);
+}
+
+.details summary {
+  cursor: pointer;
+  color: var(--faint);
+  font-size: 12px;
+}
+
+.timeline {
+  list-style: none;
+  margin: 6px 0;
+  padding: 0;
+  display: grid;
+  gap: 6px;
+  font-size: 12px;
+}
+
+.timeline li {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 8px;
+  padding-left: 10px;
+  border-left: 2px solid var(--line-strong);
+}
+
+.timeline time {
+  color: var(--faint);
+  font-variant-numeric: tabular-nums;
+}
+
+.eventKind {
+  font-weight: 500;
+  text-transform: capitalize;
+}
+
+.eventSummary {
+  color: var(--muted);
+}
+
+.eventBy {
+  color: var(--faint);
+}
+
+.cardLink {
+  text-decoration: none;
+}
+
+.cardLink:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* The stage menu floats in on hover or focus, so it takes no room. On touch it sits in the card. */
+.card {
+  position: relative;
+}
+
+.moveRow {
+  position: absolute;
+  right: 8px;
+  top: 8px;
+  width: 128px;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 120ms;
+}
+
+.card:hover .moveRow,
+.card:focus-within .moveRow {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.moveRow .select {
+  background: var(--raised);
+  box-shadow: var(--shadow-pop);
+}
+
+@media (hover: none) {
+  .moveRow {
+    position: static;
+    width: auto;
+    opacity: 1;
+    pointer-events: auto;
+    margin-top: 4px;
+  }
+  .moveRow .select {
+    box-shadow: none;
+  }
+}
+
+.select {
+  flex: 1;
+  height: 24px;
+  padding: 0 4px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-s);
+  background: var(--sunken);
+  color: var(--ink);
+  font: inherit;
+  font-size: 12px;
+}
+
+@media (max-width: 860px) {
+  .board {
+    grid-auto-columns: 86%;
+    margin: 0 -14px;
+    padding: 0 14px 8px;
+    scroll-padding: 0 14px;
+    scroll-snap-type: x mandatory;
+  }
+  .column {
+    max-height: none;
+  }
+}
+
+/* ---------- Filters ---------- */
+
+.filterDrawer summary {
+  display: inline-flex;
+  align-items: center;
+  height: 28px;
+  padding: 0 10px;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-m);
+  background: var(--raised);
+  font-weight: 500;
+  cursor: pointer;
+  list-style: none;
+}
+
+.filterDrawer summary::-webkit-details-marker {
+  display: none;
+}
+
+/* ---------- Drawer ---------- */
+
+.scrim {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  background: rgba(5, 7, 10, 0.45);
+}
+
+.drawer {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 41;
+  width: min(480px, 100vw);
+  overflow-y: auto;
+  padding: 18px 20px 40px;
+  border-left: 1px solid var(--line-strong);
+  background: var(--raised);
+  box-shadow: var(--shadow-pop);
+  animation: slideIn 160ms ease-out;
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateX(24px);
+    opacity: 0;
+  }
+}
+
+.drawerHead {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  justify-content: space-between;
+}
+
+.drawerTitle {
+  font-size: 17px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.previewImg {
+  width: 100%;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-m);
+  background: #fff;
+}
+
+@media (max-width: 860px) {
+  .drawer {
+    top: 8vh;
+    width: 100vw;
+    border-left: 0;
+    border-top: 1px solid var(--line-strong);
+    border-radius: var(--radius-l) var(--radius-l) 0 0;
+    padding-bottom: calc(40px + env(safe-area-inset-bottom));
+    animation-name: sheetIn;
+  }
+  @keyframes sheetIn {
+    from {
+      transform: translateY(32px);
+      opacity: 0;
+    }
+  }
+}
+
+/* ---------- Funnel ---------- */
+
+.funnel {
+  display: grid;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.funnelRow {
+  display: grid;
+  grid-template-columns: 82px minmax(0, 1fr) 64px;
+  align-items: center;
+  gap: 10px;
+  font-size: 12.5px;
+}
+
+.funnelRow > span:last-child {
+  text-align: right;
+}
+
+.barTrack {
+  height: 8px;
+  border-radius: 999px;
+  background: var(--sunken);
+  overflow: hidden;
+}
+
+.barFill {
+  display: block;
+  height: 100%;
+  border-radius: 999px;
+  background: var(--accent);
+}
+
+/* ---------- Velocity ---------- */
+
+.velocity {
+  display: grid;
+  gap: 12px;
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-l);
+  background: var(--raised);
+  min-width: 0;
+}
+
+.velocityHead {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.velocityTitle {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.velocityNote {
+  margin: 2px 0 0;
+  max-width: 68ch;
+  color: var(--faint);
+  font-size: 12px;
+}
+
+.headerRight {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.segment {
+  display: inline-flex;
+  padding: 2px;
+  gap: 2px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-m);
+  background: var(--sunken);
+}
+
+.segmentButton {
+  height: 24px;
+  padding: 0 9px;
+  border: 0;
+  border-radius: var(--radius-s);
+  background: transparent;
+  color: var(--muted);
+  font: inherit;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.segmentButton[aria-pressed="true"] {
+  background: var(--raised);
+  color: var(--ink);
+  box-shadow: 0 0 0 1px var(--line-strong);
+}
+
+.velocityStats {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 12px 28px;
+}
+
+.velocityStat {
+  display: grid;
+  grid-template-columns: auto auto;
+  align-items: baseline;
+  column-gap: 8px;
+}
+
+.velocityStat strong {
+  font-size: 22px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  font-variant-numeric: tabular-nums;
+}
+
+.velocityStatLabel {
+  grid-column: 1 / -1;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.velocityStatHint {
+  grid-column: 1 / -1;
+  color: var(--faint);
+  font-size: 11.5px;
+}
+
+.deltaUp {
+  color: var(--good);
+  font-weight: 600;
+}
+
+.deltaDown {
+  color: var(--low);
+  font-weight: 600;
+}
+
+.velocityRange {
+  margin: 0 0 0 auto;
+  color: var(--faint);
+  font-size: 12px;
+}
+
+.velocityEmpty {
+  margin: 0;
+  padding: 24px;
+  color: var(--muted);
+  text-align: center;
+}
+
+.velocityScroll {
+  overflow-x: auto;
+}
+
+.velocitySvg {
+  display: block;
+}
+
+.gridLine {
+  stroke: var(--line);
+  stroke-width: 1;
+}
+
+.axisText {
+  fill: var(--faint);
+  font-size: 10.5px;
+  font-family: var(--font);
+}
+
+.averageLine {
+  fill: none;
+  stroke: var(--muted);
+  stroke-width: 1.5;
+  stroke-dasharray: 4 3;
+}
+
+.responseLine {
+  fill: none;
+  stroke: var(--low);
+  stroke-width: 1.75;
+}
+
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 14px;
+  margin: 8px 0 0;
+  padding: 0;
+  list-style: none;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.legend li {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.swatch {
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+}
+
+.swatchLine {
+  height: 2px;
+}
+
+.swatchDash {
+  width: 12px;
+  border-top: 2px dashed var(--muted);
+}
+
+.skeleton {
+  height: 220px;
+  border-radius: var(--radius-m);
+  background: var(--sunken);
+}
+
+.eyebrow {
+  margin: 0;
+  color: var(--faint);
+  font-size: 12px;
+}

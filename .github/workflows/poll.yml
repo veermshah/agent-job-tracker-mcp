@@ -1,0 +1,43 @@
+name: Poll postings
+
+# Disabled until the repository variable POLLER_ENABLED is the string true
+# and the DATABASE_URL secret is set. workflow_dispatch does not bypass the if.
+on:
+  # The 15-minute poll runs on Vercel (vercel.json schedules -> /api/cron/poll). This is a longer sweep every
+  # six hours as a backup; GitHub delays or drops frequent schedules, and each run costs private-repo minutes.
+  schedule:
+    - cron: "19 */6 * * *"
+  workflow_dispatch:
+
+# One poll at a time. A run that is still going when the next one is due finishes first.
+concurrency:
+  group: poll-postings
+  cancel-in-progress: false
+
+jobs:
+  poll:
+    if: vars.POLLER_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 14
+    env:
+      POLL_BUDGET_MS: "480000"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run poll
+        env:
+          POLLER_ENABLED: ${{ vars.POLLER_ENABLED }}
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+          PAY_BAR_USD: ${{ vars.PAY_BAR_USD }}
+          FIT_DISPATCH_MIN: ${{ vars.FIT_DISPATCH_MIN }}
+          SKIP_IF_NO_RANGE: ${{ vars.SKIP_IF_NO_RANGE }}
+          COMPANY_CAPS: ${{ vars.COMPANY_CAPS }}
+          POLLER_AUTO_LEADS: ${{ vars.POLLER_AUTO_LEADS }}
+          POLLER_SMARTRECRUITERS: ${{ vars.POLLER_SMARTRECRUITERS }}
+          POLLER_ICIMS: ${{ vars.POLLER_ICIMS }}
+          POLLER_JOBVITE: ${{ vars.POLLER_JOBVITE }}
+          POLLER_RECRUITEE: ${{ vars.POLLER_RECRUITEE }}

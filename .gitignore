@@ -1,0 +1,11 @@
+node_modules/
+.next/
+.vercel/
+.data/
+.env
+.env*
+!.env.example
+*.tsbuildinfo
+next-env.d.ts
+.superpowers/
+poller/out/

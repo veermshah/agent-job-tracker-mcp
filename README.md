@@ -1,5 +1,9 @@
 # agent-job-tracker-mcp
 
+[![agent-job-tracker-mcp demo](media/demo.gif)](media/demo.mp4)
+
+[Watch the 27-second demo](media/demo.mp4)
+
 A self-hosted remote MCP server that lets one or more AI agents share your job search without stepping on each other. Agents connect over OAuth 2.1 (or a personal API key), log leads, claim a posting before they work on it, record every stage change with its evidence, read job mail, and ask for a ranked list of what needs attention today. A private Kanban board at `/board` shows the same data to you.
 
 It runs as Next.js route handlers on Vercel with Neon Postgres and Drizzle. It never sends, edits or deletes mail; follow-ups come back as drafts. Each person runs their own instance.
